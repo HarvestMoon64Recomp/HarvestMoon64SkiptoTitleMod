@@ -1,0 +1,7 @@
+{
+    "name": "Skip_to_Title",
+    "version_number": "0.0.2",
+    "website_url": "https://github.com/HarvestMoon64Recomp/HarvestMoon64SkiptoTitleMod",
+    "description": "Skips straight to the file select screen past the logos and intro.",
+    "dependencies": []
+}
