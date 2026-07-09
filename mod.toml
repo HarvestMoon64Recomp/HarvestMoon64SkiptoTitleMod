@@ -8,17 +8,17 @@
 id = "hm64_recomp_skip_to_title_screen_mod"
 
 # Version of this mod.
-version = "1.0.0"
+version = "0.0.3"
 
 # The name that will show up for this mod in the mod menu. This should be human readable.
-display_name = "Skip To Title Screen"
+display_name = "Boot Options"
 
 # The description that will show up when this mod is displayed in the mod menu. This should be human readable.
-description =  "Skips the long boot screens and intro cutscene and loads straight into the title screen"
+description =  "Lets you choose how far to skip the game's boot sequence."
 
 # A short description that will show up in this mod's entry in the mod list. This should be human readable and kept short
 # to prevent it from being cut off due to the limited space.
-short_description = "Skips to title screen"
+short_description = "Configurable boot skip options"
 
 # Authors of this mod.
 authors = [ "srbananaman" ]
@@ -47,6 +47,15 @@ native_libraries = [
 # Example native library:
 #    { name = "my_native_library", funcs = ["my_native_library_function"] }
 ]
+
+# Config options that show up in this mod's entry in the mod menu.
+[[manifest.config_options]]
+id = "skip_target"
+name = "Skip To"
+description = "Chooses how far the game's boot sequence is skipped when starting a new game."
+type = "Enum"
+options = [ "Default", "Prologue", "Title Screen", "File Select" ]
+default = "File Select"
 
 # Inputs to the mod tool.
 [inputs]

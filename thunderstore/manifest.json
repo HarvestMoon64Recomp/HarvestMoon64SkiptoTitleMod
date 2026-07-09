@@ -1,7 +1,7 @@
 {
-    "name": "Skip_to_Title",
-    "version_number": "0.0.2",
-    "website_url": "https://github.com/HarvestMoon64Recomp/HarvestMoon64SkiptoTitleMod",
-    "description": "Skips straight to the file select screen past the logos and intro.",
+    "name": "Boot_Options",
+    "version_number": "0.0.3",
+    "website_url": "https://github.com/HarvestMoon64Recomp/HarvestMoon64BootOptionsMod",
+    "description": "Configurable startup skipping.",
     "dependencies": []
 }

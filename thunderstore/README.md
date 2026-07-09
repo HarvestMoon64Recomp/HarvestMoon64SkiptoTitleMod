@@ -1,3 +1,8 @@
 # Skip to Title Mod
 
-Skips the slow intro and logos straight into the file select screen
+Configurable startup skipping
+
+Default - None
+Prologue - Skip boot logos
+Title Screen - Skips straight to title
+File Select - Skips straight to file select

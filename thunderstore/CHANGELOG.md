@@ -2,3 +2,7 @@
 
 \- Initial release
 
+\### 0.0.3
+
+\- Add more boot options in config
+
